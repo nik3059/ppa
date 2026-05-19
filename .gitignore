@@ -1,0 +1,23 @@
+# datasets
+*.csv
+*.parquet
+
+# notebooks checkpoints
+.ipynb_checkpoints/
+
+# models
+*.pkl
+*.onnx
+*.pt
+*.pth
+
+# AutoML
+AutogluonModels/
+
+# MLFlow
+mlruns/
+mlflow.db
+
+# python cache
+__pycache__/
+*.pyc
